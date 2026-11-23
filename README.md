@@ -1,7 +1,8 @@
-# Udemy bootcamp repo
+# Udemy Python Bootcamp
 
-Git repository to be able to work more easily and track progress of the Udemy Python bootcamp.
+Git repository to work more easily on and track progress of the <a href="https://www.udemy.com/course/100-days-of-code/learn/">Udemy Python bootcamp</a>.
 
-Each day corresponds to a small project. Only day 17 onwards are uploaded as day 1 to 16 were just guided programming exercises/quizzes.
+* Each day corresponds to an individual project.
+* Only day 17 onwards are uploaded as day 1 to 16 were simple programming exercises/quizzes.
 
-No AI used! For the sake of learning.
+**No AI used!** For the sake of learning.
