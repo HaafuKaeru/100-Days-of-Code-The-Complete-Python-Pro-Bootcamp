@@ -7,3 +7,5 @@
 .postman/
 postman/
 *Db.*
+.ipynb_checkpoints/
+.jupyter/
